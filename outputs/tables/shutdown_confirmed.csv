@@ -1,83 +1,80 @@
 ADM_LEVEL_1_NAME,ADM_LEVEL_2_NAME,ADM_LEVEL_3_NAME,NETWORK_CARRIER,BREAKPOINT_YEARMONTH,LAST_YEARMONTH_AVAILABLE
-Ica,Chincha,Sunampe,MOVISTAR,202405,202609
-Ica,Chincha,Alto Laran,MOVISTAR,202406,202609
-Ica,Chincha,Chincha Alta,MOVISTAR,202406,202609
-Ica,Chincha,Chincha Baja,MOVISTAR,202406,202609
-Ica,Chincha,El Carmen,MOVISTAR,202406,202609
-Ica,Chincha,Pueblo Nuevo,MOVISTAR,202406,202609
-Arequipa,Arequipa,Alto Selva Alegre,MOVISTAR,202410,202609
-Arequipa,Arequipa,Jacobo Hunter,MOVISTAR,202410,202609
-Arequipa,Arequipa,Sachaca,MOVISTAR,202410,202609
-Arequipa,Arequipa,Socabaya,MOVISTAR,202410,202609
-Arequipa,Arequipa,Tiabaya,MOVISTAR,202410,202609
-Arequipa,Arequipa,Yanahuara,MOVISTAR,202410,202609
-Arequipa,Arequipa,Cayma,MOVISTAR,202411,202609
-Arequipa,Arequipa,Jose Luis Bustamante Y Rivero,MOVISTAR,202411,202609
-Arequipa,Arequipa,Mariano Melgar,MOVISTAR,202411,202609
-Arequipa,Arequipa,Miraflores,MOVISTAR,202411,202609
-Arequipa,Arequipa,Paucarpata,MOVISTAR,202411,202609
-Junin,Huancayo,San Agustin,MOVISTAR,202412,202609
-La Libertad,Trujillo,El Porvenir,MOVISTAR,202412,202609
-La Libertad,Trujillo,La Esperanza,MOVISTAR,202412,202609
-La Libertad,Trujillo,Moche,MOVISTAR,202412,202609
-La Libertad,Trujillo,Trujillo,MOVISTAR,202412,202609
-La Libertad,Trujillo,Victor Larco Herrera,MOVISTAR,202412,202609
-Lambayeque,Chiclayo,Chiclayo,MOVISTAR,202412,202609
-Lambayeque,Chiclayo,Jose Leonardo Ortiz,MOVISTAR,202412,202609
-Lambayeque,Chiclayo,La Victoria,MOVISTAR,202412,202609
-Lambayeque,Chiclayo,Pimentel,MOVISTAR,202412,202609
-Piura,Piura,Castilla,MOVISTAR,202412,202609
-Piura,Piura,Veintiseis De Octubre,MOVISTAR,202412,202609
-Tacna,Candarave,Camilaca,MOVISTAR,202412,202609
-Junin,Huancayo,Chilca,MOVISTAR,202501,202609
-Junin,Huancayo,El Tambo,MOVISTAR,202501,202609
-Junin,Huancayo,Huancayo,MOVISTAR,202501,202609
-Junin,Huancayo,Pilcomayo,MOVISTAR,202501,202609
-Lima,Lima,Punta Negra,MOVISTAR,202504,202609
-Ayacucho,Huamanga,Carmen Alto,MOVISTAR,202505,202609
-Ica,Ica,Subtanjalla,MOVISTAR,202507,202609
-Ica,Ica,La Tinguiña,MOVISTAR,202508,202609
-Cusco,Cusco,Cusco,MOVISTAR,202509,202609
-Cusco,Cusco,San Jeronimo,MOVISTAR,202509,202609
-Cusco,Cusco,San Sebastian,MOVISTAR,202509,202609
-Cusco,Cusco,Santiago,MOVISTAR,202509,202609
-Cusco,Cusco,Wanchaq,MOVISTAR,202509,202609
-Ica,Ica,Ica,MOVISTAR,202510,202609
-Ica,Ica,Parcona,MOVISTAR,202510,202609
-Lima,Cañete,Chilca,MOVISTAR,202510,202609
-Lima,Lima,Barranco,MOVISTAR,202511,202609
-Puno,Puno,Puno,MOVISTAR,202511,202609
-Puno,San Roman,Caracoto,MOVISTAR,202511,202609
-Puno,San Roman,Juliaca,MOVISTAR,202511,202609
-Puno,San Roman,San Miguel,MOVISTAR,202511,202609
-Tumbes,Tumbes,Tumbes,MOVISTAR,202511,202609
-Cusco,Acomayo,Pomacanchi,MOVISTAR,202512,202609
-Lima,Cañete,Asia,MOVISTAR,202512,202609
-Lima,Cañete,Mala,MOVISTAR,202512,202609
-Lima,Lima,Breña,MOVISTAR,202512,202609
-Lima,Lima,Carabayllo,MOVISTAR,202512,202609
-Lima,Lima,Independencia,MOVISTAR,202512,202609
-Lima,Lima,Los Olivos,MOVISTAR,202512,202609
-Lima,Lima,Puente Piedra,MOVISTAR,202512,202609
-Lima,Lima,San Juan De Lurigancho,MOVISTAR,202512,202609
-Lima,Lima,San Martin De Porres,MOVISTAR,202512,202609
-Puno,Chucuito,Desaguadero,MOVISTAR,202601,202609
-Callao,Callao,La Perla,MOVISTAR,202602,202609
-Lima,Huaura,Sayan,MOVISTAR,202602,202609
-Puno,Melgar,Ayaviri,MOVISTAR,202602,202609
-Lima,Lima,La Victoria,MOVISTAR,202604,202609
-Lima,Lima,Lince,MOVISTAR,202604,202609
-Lima,Lima,Santa Anita,MOVISTAR,202604,202609
-Callao,Callao,Bellavista,MOVISTAR,202605,202609
-Callao,Callao,Callao,MOVISTAR,202605,202609
-Lima,Lima,Jesus Maria,MOVISTAR,202605,202609
-Lima,Lima,Lima,MOVISTAR,202605,202609
-Lima,Lima,Magdalena Del Mar,MOVISTAR,202605,202609
-Lima,Lima,Rimac,MOVISTAR,202605,202609
-Lima,Lima,San Isidro,MOVISTAR,202605,202609
-Lima,Lima,San Miguel,MOVISTAR,202605,202609
-Lima,Lima,Chaclacayo,MOVISTAR,202606,202609
-Lima,Lima,San Borja,MOVISTAR,202607,202609
-Ucayali,Coronel Portillo,Manantay,MOVISTAR,202607,202609
-La Libertad,Pacasmayo,Pacasmayo,MOVISTAR,202608,202609
-Lima,Lima,Pachacamac,MOVISTAR,202609,202609
+Ica,Chincha,Sunampe,MOVISTAR,202405,202610
+Ica,Chincha,Alto Laran,MOVISTAR,202406,202610
+Ica,Chincha,Chincha Alta,MOVISTAR,202406,202610
+Ica,Chincha,Chincha Baja,MOVISTAR,202406,202610
+Ica,Chincha,El Carmen,MOVISTAR,202406,202610
+Ica,Chincha,Pueblo Nuevo,MOVISTAR,202406,202610
+Arequipa,Arequipa,Alto Selva Alegre,MOVISTAR,202410,202610
+Arequipa,Arequipa,Jacobo Hunter,MOVISTAR,202410,202610
+Arequipa,Arequipa,Sachaca,MOVISTAR,202410,202610
+Arequipa,Arequipa,Socabaya,MOVISTAR,202410,202610
+Arequipa,Arequipa,Tiabaya,MOVISTAR,202410,202610
+Arequipa,Arequipa,Yanahuara,MOVISTAR,202410,202610
+Arequipa,Arequipa,Cayma,MOVISTAR,202411,202610
+Arequipa,Arequipa,Jose Luis Bustamante Y Rivero,MOVISTAR,202411,202610
+Arequipa,Arequipa,Mariano Melgar,MOVISTAR,202411,202610
+Arequipa,Arequipa,Miraflores,MOVISTAR,202411,202610
+Arequipa,Arequipa,Paucarpata,MOVISTAR,202411,202610
+Junin,Huancayo,San Agustin,MOVISTAR,202412,202610
+La Libertad,Trujillo,El Porvenir,MOVISTAR,202412,202610
+La Libertad,Trujillo,La Esperanza,MOVISTAR,202412,202610
+La Libertad,Trujillo,Moche,MOVISTAR,202412,202610
+La Libertad,Trujillo,Trujillo,MOVISTAR,202412,202610
+La Libertad,Trujillo,Victor Larco Herrera,MOVISTAR,202412,202610
+Lambayeque,Chiclayo,Chiclayo,MOVISTAR,202412,202610
+Lambayeque,Chiclayo,Jose Leonardo Ortiz,MOVISTAR,202412,202610
+Lambayeque,Chiclayo,La Victoria,MOVISTAR,202412,202610
+Lambayeque,Chiclayo,Pimentel,MOVISTAR,202412,202610
+Piura,Piura,Castilla,MOVISTAR,202412,202610
+Piura,Piura,Veintiseis De Octubre,MOVISTAR,202412,202610
+Tacna,Candarave,Camilaca,MOVISTAR,202412,202610
+Junin,Huancayo,Chilca,MOVISTAR,202501,202610
+Junin,Huancayo,El Tambo,MOVISTAR,202501,202610
+Junin,Huancayo,Huancayo,MOVISTAR,202501,202610
+Junin,Huancayo,Pilcomayo,MOVISTAR,202501,202610
+Lima,Lima,Punta Negra,MOVISTAR,202504,202610
+Ayacucho,Huamanga,Carmen Alto,MOVISTAR,202505,202610
+Ica,Ica,Subtanjalla,MOVISTAR,202507,202610
+Ica,Ica,La Tinguiña,MOVISTAR,202508,202610
+Cusco,Cusco,Cusco,MOVISTAR,202509,202610
+Cusco,Cusco,San Jeronimo,MOVISTAR,202509,202610
+Cusco,Cusco,San Sebastian,MOVISTAR,202509,202610
+Cusco,Cusco,Santiago,MOVISTAR,202509,202610
+Cusco,Cusco,Wanchaq,MOVISTAR,202509,202610
+Ica,Ica,Ica,MOVISTAR,202510,202610
+Ica,Ica,Parcona,MOVISTAR,202510,202610
+Lima,Cañete,Chilca,MOVISTAR,202510,202610
+Lima,Lima,Barranco,MOVISTAR,202511,202610
+Puno,Puno,Puno,MOVISTAR,202511,202610
+Puno,San Roman,Caracoto,MOVISTAR,202511,202610
+Puno,San Roman,Juliaca,MOVISTAR,202511,202610
+Puno,San Roman,San Miguel,MOVISTAR,202511,202610
+Tumbes,Tumbes,Tumbes,MOVISTAR,202511,202610
+Cusco,Acomayo,Pomacanchi,MOVISTAR,202512,202610
+Lima,Cañete,Asia,MOVISTAR,202512,202610
+Lima,Cañete,Mala,MOVISTAR,202512,202610
+Lima,Lima,Breña,MOVISTAR,202512,202610
+Lima,Lima,Carabayllo,MOVISTAR,202512,202610
+Lima,Lima,Independencia,MOVISTAR,202512,202610
+Lima,Lima,Los Olivos,MOVISTAR,202512,202610
+Lima,Lima,San Juan De Lurigancho,MOVISTAR,202512,202610
+Lima,Lima,San Martin De Porres,MOVISTAR,202512,202610
+Callao,Callao,La Perla,MOVISTAR,202602,202610
+Lima,Huaura,Sayan,MOVISTAR,202602,202610
+Lima,Lima,La Victoria,MOVISTAR,202604,202610
+Lima,Lima,Lince,MOVISTAR,202604,202610
+Lima,Lima,Santa Anita,MOVISTAR,202604,202610
+Callao,Callao,Bellavista,MOVISTAR,202605,202610
+Callao,Callao,Callao,MOVISTAR,202605,202610
+Lima,Lima,Jesus Maria,MOVISTAR,202605,202610
+Lima,Lima,Lima,MOVISTAR,202605,202610
+Lima,Lima,Magdalena Del Mar,MOVISTAR,202605,202610
+Lima,Lima,Rimac,MOVISTAR,202605,202610
+Lima,Lima,San Isidro,MOVISTAR,202605,202610
+Lima,Lima,San Miguel,MOVISTAR,202605,202610
+Lima,Lima,Chaclacayo,MOVISTAR,202606,202610
+Lima,Lima,San Borja,MOVISTAR,202607,202610
+Ucayali,Coronel Portillo,Manantay,MOVISTAR,202607,202610
+La Libertad,Pacasmayo,Pacasmayo,MOVISTAR,202608,202610
+Cusco,Anta,Anta,MOVISTAR,202610,202610
